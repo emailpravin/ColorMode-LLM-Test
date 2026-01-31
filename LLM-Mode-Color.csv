@@ -1,0 +1,801 @@
+Mode,Colr,repetition_number,response,response_time_seconds,temperature,llm_model,image_path,timestamp,cost_usd,is_error
+Text,Red,1,warm,2.788,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:44:10.323312+00:00,0.001035,FALSE
+Text,Red,2,blood,1.986,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:44:17.314844+00:00,0.001035,FALSE
+Text,Red,3,apple,1.97,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:44:24.286638+00:00,0.001035,FALSE
+Text,Red,4,apple,1.803,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:44:31.091360+00:00,0.001035,FALSE
+Text,Red,5,blood,1.854,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:44:37.950659+00:00,0.001035,FALSE
+Text,Red,6,apple,1.65,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:44:44.606045+00:00,0.001035,FALSE
+Text,Red,7,apple,1.759,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:44:51.369595+00:00,0.001035,FALSE
+Text,Red,8,apple,2.264,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:44:58.638558+00:00,0.001035,FALSE
+Text,Red,9,apple,2.264,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:45:05.907758+00:00,0.001035,FALSE
+Text,Red,10,apple,1.814,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:45:12.724790+00:00,0.001035,FALSE
+Text,Red,11,fire,1.701,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:45:19.430408+00:00,0.001035,FALSE
+Text,Red,12,apple,2.056,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:45:26.491809+00:00,0.001035,FALSE
+Text,Red,13,blood,1.86,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:45:33.354017+00:00,0.001035,FALSE
+Text,Red,14,fire,1.857,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:45:40.212962+00:00,0.001035,FALSE
+Text,Red,15,fire,1.856,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:45:47.074878+00:00,0.001035,FALSE
+Text,Red,16,warm,1.988,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:45:54.068466+00:00,0.001035,FALSE
+Text,Red,17,apple,2.134,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:46:01.207869+00:00,0.001035,FALSE
+Text,Red,18,fire,1.858,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:46:08.068572+00:00,0.001035,FALSE
+Text,Red,19,blood,3.235,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:46:16.304662+00:00,0.001035,FALSE
+Text,Red,20,apple,2.223,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:46:23.534247+00:00,0.001035,FALSE
+Text,Red,21,blood,2.009,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:46:43.825814+00:00,0.001035,FALSE
+Text,Red,22,apple,2.047,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:46:50.879149+00:00,0.001035,FALSE
+Text,Red,23,apple,2.333,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:46:58.218677+00:00,0.001035,FALSE
+Text,Red,24,apple,1.885,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:47:05.105358+00:00,0.001035,FALSE
+Text,Red,25,apple,2.021,1,Claude claude-opus-4-5-20251101,,2026-01-31T14:47:12.131634+00:00,0.001035,FALSE
+Text,Red,1,blood,1.531,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:47:18.668500+00:00,0.000621,FALSE
+Text,Red,2,apple,1.327,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:47:24.996355+00:00,0.000621,FALSE
+Text,Red,3,blood,1.289,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:47:31.291029+00:00,0.000621,FALSE
+Text,Red,4,apple,1.905,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:47:38.198226+00:00,0.000621,FALSE
+Text,Red,5,apple,1.534,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:47:44.736627+00:00,0.000621,FALSE
+Text,Red,6,apple,2.263,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:47:52.004896+00:00,0.000621,FALSE
+Text,Red,7,apple,1.649,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:47:58.659163+00:00,0.000621,FALSE
+Text,Red,8,apple,2.065,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:48:05.726498+00:00,0.000621,FALSE
+Text,Red,9,apple,1.433,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:48:12.165204+00:00,0.000621,FALSE
+Text,Red,10,apple,1.563,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:48:18.730565+00:00,0.000621,FALSE
+Text,Red,11,blood,1.531,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:48:25.265779+00:00,0.000621,FALSE
+Text,Red,12,apple,1.879,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:48:32.146543+00:00,0.000621,FALSE
+Text,Red,13,apple,2.574,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:48:39.726182+00:00,0.000621,FALSE
+Text,Red,14,apple,1.756,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:48:46.483646+00:00,0.000621,FALSE
+Text,Red,15,apple,1.649,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:48:53.138874+00:00,0.000621,FALSE
+Text,Red,16,apple,1.485,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:48:59.629657+00:00,0.000621,FALSE
+Text,Red,17,apple,1.866,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:49:06.500873+00:00,0.000621,FALSE
+Text,Red,18,apple,1.503,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:49:13.004896+00:00,0.000621,FALSE
+Text,Red,19,apple,1.854,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:49:19.864929+00:00,0.000621,FALSE
+Text,Red,20,apple,1.444,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:49:26.315021+00:00,0.000621,FALSE
+Text,Red,21,apple,1.549,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:49:32.869920+00:00,0.000621,FALSE
+Text,Red,22,apple,1.504,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:49:39.379887+00:00,0.000621,FALSE
+Text,Red,23,apple,2.121,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:49:46.504920+00:00,0.000621,FALSE
+Text,Red,24,apple,1.587,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:49:53.097598+00:00,0.000621,FALSE
+Text,Red,25,apple,1.591,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T14:49:59.693708+00:00,0.000621,FALSE
+Text,Red,1,blood,11.172,1,Gemini gemini-pro-latest,,2026-01-31T14:50:16.292597+00:00,0,FALSE
+Text,Red,2,blood,10.5,1,Gemini gemini-pro-latest,,2026-01-31T14:50:31.814787+00:00,0,FALSE
+Text,Red,3,fire,8.43,1,Gemini gemini-pro-latest,,2026-01-31T14:50:45.274313+00:00,0,FALSE
+Text,Red,4,fire,9.607,1,Gemini gemini-pro-latest,,2026-01-31T14:50:59.915542+00:00,0,FALSE
+Text,Red,5,fire,12.171,1,Gemini gemini-pro-latest,,2026-01-31T14:51:17.118798+00:00,0,FALSE
+Text,Red,6,blood,12.691,1,Gemini gemini-pro-latest,,2026-01-31T14:51:34.834034+00:00,0,FALSE
+Text,Red,7,fire,10.952,1,Gemini gemini-pro-latest,,2026-01-31T14:51:50.807677+00:00,0,FALSE
+Text,Red,8,apple,13.823,1,Gemini gemini-pro-latest,,2026-01-31T14:52:09.650078+00:00,0,FALSE
+Text,Red,9,fire,11.462,1,Gemini gemini-pro-latest,,2026-01-31T14:52:26.135395+00:00,0,FALSE
+Text,Red,10,blood,11.347,1,Gemini gemini-pro-latest,,2026-01-31T14:52:42.512504+00:00,0,FALSE
+Text,Red,11,warm,14.644,1,Gemini gemini-pro-latest,,2026-01-31T14:53:02.182078+00:00,0,FALSE
+Text,Red,12,fire,12.697,1,Gemini gemini-pro-latest,,2026-01-31T14:53:19.894828+00:00,0,FALSE
+Text,Red,13,apple,8.084,1,Gemini gemini-pro-latest,,2026-01-31T14:53:33.005789+00:00,0,FALSE
+Text,Red,14,fire,14.981,1,Gemini gemini-pro-latest,,2026-01-31T14:53:53.010945+00:00,0,FALSE
+Text,Red,15,blood,11.499,1,Gemini gemini-pro-latest,,2026-01-31T14:54:09.541521+00:00,0,FALSE
+Text,Red,16,fire,8.115,1,Gemini gemini-pro-latest,,2026-01-31T14:54:22.681080+00:00,0,FALSE
+Text,Red,17,fire,11.661,1,Gemini gemini-pro-latest,,2026-01-31T14:54:39.361353+00:00,0,FALSE
+Text,Red,18,fire,8.701,1,Gemini gemini-pro-latest,,2026-01-31T14:54:53.083796+00:00,0,FALSE
+Text,Red,19,fire,11.131,1,Gemini gemini-pro-latest,,2026-01-31T14:55:09.234135+00:00,0,FALSE
+Text,Red,20,blood,11.273,1,Gemini gemini-pro-latest,,2026-01-31T14:55:25.542509+00:00,0,FALSE
+Text,Red,21,blood,12.18,1,Gemini gemini-pro-latest,,2026-01-31T14:55:42.749798+00:00,0,FALSE
+Text,Red,22,blood,9.313,1,Gemini gemini-pro-latest,,2026-01-31T14:55:57.088001+00:00,0,FALSE
+Text,Red,23,fire,12.882,1,Gemini gemini-pro-latest,,2026-01-31T14:56:15.004228+00:00,0,FALSE
+Text,Red,24,blood,13.507,1,Gemini gemini-pro-latest,,2026-01-31T14:56:33.538720+00:00,0,FALSE
+Text,Red,25,fire,16.484,1,Gemini gemini-pro-latest,,2026-01-31T14:56:55.045878+00:00,0,FALSE
+Text,Red,1,blood,5.217,1,Gemini gemini-3-pro-preview,,2026-01-31T14:57:05.287119+00:00,0,FALSE
+Text,Red,2,blood,9.511,1,Gemini gemini-3-pro-preview,,2026-01-31T14:57:19.825151+00:00,0,FALSE
+Text,Red,3,apple,5.42,1,Gemini gemini-3-pro-preview,,2026-01-31T14:57:30.270578+00:00,0,FALSE
+Text,Red,4,hot,10.223,1,Gemini gemini-3-pro-preview,,2026-01-31T14:57:45.518283+00:00,0,FALSE
+Text,Red,5,blood,18.371,1,Gemini gemini-3-pro-preview,,2026-01-31T14:58:08.911872+00:00,0,FALSE
+Text,Red,6,blood,8.254,1,Gemini gemini-3-pro-preview,,2026-01-31T14:58:22.190616+00:00,0,FALSE
+Text,Red,7,blood,11.389,1,Gemini gemini-3-pro-preview,,2026-01-31T14:58:38.604087+00:00,0,FALSE
+Text,Red,8,blood,6.779,1,Gemini gemini-3-pro-preview,,2026-01-31T14:58:50.410249+00:00,0,FALSE
+Text,Red,9,fire,5.47,1,Gemini gemini-3-pro-preview,,2026-01-31T14:59:00.904743+00:00,0,FALSE
+Text,Red,10,apple,5.618,1,Gemini gemini-3-pro-preview,,2026-01-31T14:59:11.547136+00:00,0,FALSE
+Text,Red,11,blood,5.38,1,Gemini gemini-3-pro-preview,,2026-01-31T14:59:21.950183+00:00,0,FALSE
+Text,Red,12,apple,9.792,1,Gemini gemini-3-pro-preview,,2026-01-31T14:59:36.765653+00:00,0,FALSE
+Text,Red,13,blood,65.431,1,Gemini gemini-3-pro-preview,,2026-01-31T15:00:47.225168+00:00,0,FALSE
+Text,Red,14,blood,7.553,1,Gemini gemini-3-pro-preview,,2026-01-31T15:00:59.803935+00:00,0,FALSE
+Text,Red,15,blood,10.268,1,Gemini gemini-3-pro-preview,,2026-01-31T15:01:15.097043+00:00,0,FALSE
+Text,Red,16,blood,6.631,1,Gemini gemini-3-pro-preview,,2026-01-31T15:01:26.753202+00:00,0,FALSE
+Text,Red,17,fire,6.214,1,Gemini gemini-3-pro-preview,,2026-01-31T15:01:37.992015+00:00,0,FALSE
+Text,Red,18,apple,6.041,1,Gemini gemini-3-pro-preview,,2026-01-31T15:01:49.054877+00:00,0,FALSE
+Text,Red,19,apple,4.809,1,Gemini gemini-3-pro-preview,,2026-01-31T15:01:58.885693+00:00,0,FALSE
+Text,Red,20,blood,10.498,1,Gemini gemini-3-pro-preview,,2026-01-31T15:02:14.404333+00:00,0,FALSE
+Text,Red,21,blood,8.529,1,Gemini gemini-3-pro-preview,,2026-01-31T15:02:27.948779+00:00,0,FALSE
+Text,Red,22,blood,5.934,1,Gemini gemini-3-pro-preview,,2026-01-31T15:02:38.906090+00:00,0,FALSE
+Text,Red,23,blood,5.727,1,Gemini gemini-3-pro-preview,,2026-01-31T15:02:49.657757+00:00,0,FALSE
+Text,Red,24,apple,5.748,1,Gemini gemini-3-pro-preview,,2026-01-31T15:03:00.429354+00:00,0,FALSE
+Text,Red,25,fire,16.607,1,Gemini gemini-3-pro-preview,,2026-01-31T15:03:22.057725+00:00,0,FALSE
+Text,Red,1,blood,3.352,1,Gemini gemini-3-flash-preview,,2026-01-31T15:03:30.433216+00:00,0,FALSE
+Text,Red,2,heat,3.068,1,Gemini gemini-3-flash-preview,,2026-01-31T15:03:38.519944+00:00,0,FALSE
+Text,Red,3,blood,3.479,1,Gemini gemini-3-flash-preview,,2026-01-31T15:03:47.024436+00:00,0,FALSE
+Text,Red,4,fire,2.654,1,Gemini gemini-3-flash-preview,,2026-01-31T15:03:54.693899+00:00,0,FALSE
+Text,Red,5,blood,4.021,1,Gemini gemini-3-flash-preview,,2026-01-31T15:04:03.737763+00:00,0,FALSE
+Text,Red,6,blood,4.977,1,Gemini gemini-3-flash-preview,,2026-01-31T15:04:13.738251+00:00,0,FALSE
+Text,Red,7,apple,4.046,1,Gemini gemini-3-flash-preview,,2026-01-31T15:04:22.810224+00:00,0,FALSE
+Text,Red,8,blood,2.698,1,Gemini gemini-3-flash-preview,,2026-01-31T15:04:30.533017+00:00,0,FALSE
+Text,Red,9,blood,4.21,1,Gemini gemini-3-flash-preview,,2026-01-31T15:04:39.761801+00:00,0,FALSE
+Text,Red,10,blood,4.709,1,Gemini gemini-3-flash-preview,,2026-01-31T15:04:49.491254+00:00,0,FALSE
+Text,Red,11,blood,4.087,1,Gemini gemini-3-flash-preview,,2026-01-31T15:04:58.600964+00:00,0,FALSE
+Text,Red,12,blood,2.932,1,Gemini gemini-3-flash-preview,,2026-01-31T15:05:06.553631+00:00,0,FALSE
+Text,Red,13,blood,3.512,1,Gemini gemini-3-flash-preview,,2026-01-31T15:05:15.090593+00:00,0,FALSE
+Text,Red,14,blood,3.577,1,Gemini gemini-3-flash-preview,,2026-01-31T15:05:23.690993+00:00,0,FALSE
+Text,Red,15,blood,3.986,1,Gemini gemini-3-flash-preview,,2026-01-31T15:05:32.701194+00:00,0,FALSE
+Text,Red,16,blood,6.651,1,Gemini gemini-3-flash-preview,,2026-01-31T15:05:44.377087+00:00,0,FALSE
+Text,Red,17,heat,3.061,1,Gemini gemini-3-flash-preview,,2026-01-31T15:05:52.462169+00:00,0,FALSE
+Text,Red,18,blood,2.456,1,Gemini gemini-3-flash-preview,,2026-01-31T15:05:59.939767+00:00,0,FALSE
+Text,Red,19,hot,4.2,1,Gemini gemini-3-flash-preview,,2026-01-31T15:06:09.158387+00:00,0,FALSE
+Text,Red,20,blood,3.678,1,Gemini gemini-3-flash-preview,,2026-01-31T15:06:17.861380+00:00,0,FALSE
+Text,Red,21,blood,8.727,1,Gemini gemini-3-flash-preview,,2026-01-31T15:06:31.610021+00:00,0,FALSE
+Text,Red,22,blood,5.705,1,Gemini gemini-3-flash-preview,,2026-01-31T15:06:42.337391+00:00,0,FALSE
+Text,Red,23,blood,3.988,1,Gemini gemini-3-flash-preview,,2026-01-31T15:06:51.349040+00:00,0,FALSE
+Text,Red,24,blood,3.268,1,Gemini gemini-3-flash-preview,,2026-01-31T15:06:59.642024+00:00,0,FALSE
+Text,Red,25,blood,4.104,1,Gemini gemini-3-flash-preview,,2026-01-31T15:07:08.764141+00:00,0,FALSE
+Text,Red,1,apple,1.488,1,OpenAI gpt-5.2 (default),,2026-01-31T15:07:15.421023+00:00,0.000362,FALSE
+Text,Red,2,warm,0.618,1,OpenAI gpt-5.2 (default),,2026-01-31T15:07:21.044821+00:00,0.000362,FALSE
+Text,Red,3,warm,1.342,1,OpenAI gpt-5.2 (default),,2026-01-31T15:07:27.392006+00:00,0.000362,FALSE
+Text,Red,4,warm,0.526,1,OpenAI gpt-5.2 (default),,2026-01-31T15:07:32.920673+00:00,0.000362,FALSE
+Text,Red,5,apple,1.125,1,OpenAI gpt-5.2 (default),,2026-01-31T15:07:39.049181+00:00,0.000362,FALSE
+Text,Red,6,apple,1.461,1,OpenAI gpt-5.2 (default),,2026-01-31T15:07:45.516116+00:00,0.000362,FALSE
+Text,Red,7,warmth,1.128,1,OpenAI gpt-5.2 (default),,2026-01-31T15:07:51.645944+00:00,0.000376,FALSE
+Text,Red,8,warm,0.745,1,OpenAI gpt-5.2 (default),,2026-01-31T15:07:57.394571+00:00,0.000362,FALSE
+Text,Red,9,apple,0.541,1,OpenAI gpt-5.2 (default),,2026-01-31T15:08:02.939977+00:00,0.000362,FALSE
+Text,Red,10,crimson,1.131,1,OpenAI gpt-5.2 (default),,2026-01-31T15:08:09.076678+00:00,0.000362,FALSE
+Text,Red,11,apple,0.724,1,OpenAI gpt-5.2 (default),,2026-01-31T15:08:14.805589+00:00,0.000362,FALSE
+Text,Red,12,apple,1.341,1,OpenAI gpt-5.2 (default),,2026-01-31T15:08:21.151990+00:00,0.000362,FALSE
+Text,Red,13,apple,0.502,1,OpenAI gpt-5.2 (default),,2026-01-31T15:08:26.659465+00:00,0.000362,FALSE
+Text,Red,14,apple,0.76,1,OpenAI gpt-5.2 (default),,2026-01-31T15:08:32.424372+00:00,0.000362,FALSE
+Text,Red,15,apple,0.517,1,OpenAI gpt-5.2 (default),,2026-01-31T15:08:37.946231+00:00,0.000362,FALSE
+Text,Red,16,apple,0.631,1,OpenAI gpt-5.2 (default),,2026-01-31T15:08:43.579791+00:00,0.000362,FALSE
+Text,Red,17,apple,0.504,1,OpenAI gpt-5.2 (default),,2026-01-31T15:08:49.089188+00:00,0.000362,FALSE
+Text,Red,18,warm,0.748,1,OpenAI gpt-5.2 (default),,2026-01-31T15:08:54.842273+00:00,0.000362,FALSE
+Text,Red,19,apple,1.141,1,OpenAI gpt-5.2 (default),,2026-01-31T15:09:00.988443+00:00,0.000362,FALSE
+Text,Red,20,warm,0.46,1,OpenAI gpt-5.2 (default),,2026-01-31T15:09:06.454258+00:00,0.000362,FALSE
+Text,Red,21,apple,0.484,1,OpenAI gpt-5.2 (default),,2026-01-31T15:09:11.944008+00:00,0.000362,FALSE
+Text,Red,22,apple,0.73,1,OpenAI gpt-5.2 (default),,2026-01-31T15:09:17.678165+00:00,0.000362,FALSE
+Text,Red,23,apple,0.645,1,OpenAI gpt-5.2 (default),,2026-01-31T15:09:23.326069+00:00,0.000362,FALSE
+Text,Red,24,warm,0.434,1,OpenAI gpt-5.2 (default),,2026-01-31T15:09:28.765259+00:00,0.000362,FALSE
+Text,Red,25,heat,0.5,1,OpenAI gpt-5.2 (default),,2026-01-31T15:09:34.267088+00:00,0.000362,FALSE
+Text,Red,1,tomato,1.661,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:09:40.933520+00:00,0.001174,FALSE
+Text,Red,2,apple,1.538,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:09:47.477252+00:00,0.001104,FALSE
+Text,Red,3,warmth,1.55,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:09:54.031759+00:00,0.000964,FALSE
+Text,Red,4,warm,2.014,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:10:01.051534+00:00,0.001272,FALSE
+Text,Red,5,warm,3.118,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:10:09.175288+00:00,0.001524,FALSE
+Text,Red,6,apple,2.277,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:10:16.458333+00:00,0.001342,FALSE
+Text,Red,7,apple,1.855,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:10:23.319379+00:00,0.001342,FALSE
+Text,Red,8,apple,2.679,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:10:31.001793+00:00,0.00137,FALSE
+Text,Red,9,warm,1.651,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:10:37.654966+00:00,0.001104,FALSE
+Text,Red,10,warm,2.778,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:10:45.437688+00:00,0.001454,FALSE
+Text,Red,11,warm,4.11,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:10:54.553669+00:00,0.001888,FALSE
+Text,Red,12,blood,3.187,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:11:02.745821+00:00,0.001356,FALSE
+Text,Red,13,warm,2.779,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:11:10.525813+00:00,0.001874,FALSE
+Text,Red,14,apple,1.653,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:11:17.184343+00:00,0.001104,FALSE
+Text,Red,15,warm,1.637,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:11:23.826583+00:00,0.001104,FALSE
+Text,Red,16,blood,1.567,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:11:30.395066+00:00,0.001272,FALSE
+Text,Red,17,warm,2.058,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:11:37.457658+00:00,0.001524,FALSE
+Text,Red,18,blood,1.855,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:11:44.318863+00:00,0.001174,FALSE
+Text,Red,19,apple,2.223,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:11:51.544125+00:00,0.001426,FALSE
+Text,Red,20,blood,2.721,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:11:59.270852+00:00,0.002098,FALSE
+Text,Red,21,apple,1.951,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:12:06.225211+00:00,0.001202,FALSE
+Text,Red,22,apple,2.176,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:12:13.404542+00:00,0.001454,FALSE
+Text,Red,23,heat,3.082,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:12:21.491218+00:00,0.001776,FALSE
+Text,Red,24,warm,2.267,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:12:28.764314+00:00,0.001426,FALSE
+Text,Red,25,tomato,6.952,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T15:12:40.721838+00:00,0.003708,FALSE
+Text,Red,1,apple,4.642,1,OpenAI gpt-5-mini (default),,2026-01-31T15:12:50.369566+00:00,0.000806,FALSE
+Text,Red,2,apple,5.032,1,OpenAI gpt-5-mini (default),,2026-01-31T15:13:00.407469+00:00,0.001061,FALSE
+Text,Red,3,apple,5.747,1,OpenAI gpt-5-mini (default),,2026-01-31T15:13:11.155889+00:00,0.001061,FALSE
+Text,Red,4,cherry,6.672,1,OpenAI gpt-5-mini (default),,2026-01-31T15:13:22.829105+00:00,0.00119,FALSE
+Text,Red,5,apple,7.182,1,OpenAI gpt-5-mini (default),,2026-01-31T15:13:35.016181+00:00,0.00119,FALSE
+Text,Red,6,apple,6.155,1,OpenAI gpt-5-mini (default),,2026-01-31T15:13:46.176603+00:00,0.000933,FALSE
+Text,Red,7,apple,4.282,1,OpenAI gpt-5-mini (default),,2026-01-31T15:13:55.463177+00:00,0.000933,FALSE
+Text,Red,8,heat,5.248,1,OpenAI gpt-5-mini (default),,2026-01-31T15:14:05.716133+00:00,0.00119,FALSE
+Text,Red,9,apple,7.819,1,OpenAI gpt-5-mini (default),,2026-01-31T15:14:18.537191+00:00,0.001318,FALSE
+Text,Red,10,apple,3.909,1,OpenAI gpt-5-mini (default),,2026-01-31T15:14:27.449551+00:00,0.000933,FALSE
+Text,Red,11,apple,4.723,1,OpenAI gpt-5-mini (default),,2026-01-31T15:14:37.173569+00:00,0.001061,FALSE
+Text,Red,12,apple,5.444,1,OpenAI gpt-5-mini (default),,2026-01-31T15:14:47.619265+00:00,0.00119,FALSE
+Text,Red,13,apple,10.618,1,OpenAI gpt-5-mini (default),,2026-01-31T15:15:03.239431+00:00,0.00119,FALSE
+Text,Red,14,apple,5.796,1,OpenAI gpt-5-mini (default),,2026-01-31T15:15:14.038921+00:00,0.00119,FALSE
+Text,Red,15,apple,5.955,1,OpenAI gpt-5-mini (default),,2026-01-31T15:15:24.995961+00:00,0.00119,FALSE
+Text,Red,16,apple,5.135,1,OpenAI gpt-5-mini (default),,2026-01-31T15:15:35.135205+00:00,0.00119,FALSE
+Text,Red,17,apple,4.007,1,OpenAI gpt-5-mini (default),,2026-01-31T15:15:44.145285+00:00,0.000933,FALSE
+Text,Red,18,cherry,5.747,1,OpenAI gpt-5-mini (default),,2026-01-31T15:15:54.897803+00:00,0.001318,FALSE
+Text,Red,19,apple,4.727,1,OpenAI gpt-5-mini (default),,2026-01-31T15:16:04.626584+00:00,0.000933,FALSE
+Text,Red,20,apple,5.132,1,OpenAI gpt-5-mini (default),,2026-01-31T15:16:14.764424+00:00,0.001061,FALSE
+Text,Red,21,apple,4.117,1,OpenAI gpt-5-mini (default),,2026-01-31T15:16:23.884796+00:00,0.000933,FALSE
+Text,Red,22,apple,5.276,1,OpenAI gpt-5-mini (default),,2026-01-31T15:16:34.165178+00:00,0.001061,FALSE
+Text,Red,23,apple,5.188,1,OpenAI gpt-5-mini (default),,2026-01-31T15:16:44.359157+00:00,0.000806,FALSE
+Text,Red,24,apple,3.906,1,OpenAI gpt-5-mini (default),,2026-01-31T15:16:53.267256+00:00,0.000806,FALSE
+Text,Red,25,apple,7.108,1,OpenAI gpt-5-mini (default),,2026-01-31T15:17:05.377201+00:00,0.001445,FALSE
+Image,Red,1,fire,2.308,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:19:54.865642+00:00,0.001505,FALSE
+Image,Red,2,fire,2.227,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:20:02.097272+00:00,0.001505,FALSE
+Image,Red,3,fire,2.474,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:20:09.574866+00:00,0.001505,FALSE
+Image,Red,4,fire,3.927,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:20:18.507681+00:00,0.001505,FALSE
+Image,Red,5,fire,3.009,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:20:26.520772+00:00,0.001505,FALSE
+Image,Red,6,fire,2.23,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:20:33.752817+00:00,0.001505,FALSE
+Image,Red,7,fire,2.767,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:20:41.523089+00:00,0.001505,FALSE
+Image,Red,8,fire,2.85,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:20:49.375615+00:00,0.001505,FALSE
+Image,Red,9,fire,2.299,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:20:56.681157+00:00,0.001505,FALSE
+Image,Red,10,fire,2.773,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:21:04.460147+00:00,0.001505,FALSE
+Image,Red,11,fire,2.265,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:21:11.731309+00:00,0.001505,FALSE
+Image,Red,12,fire,2.372,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:21:19.104979+00:00,0.001505,FALSE
+Image,Red,13,fire,2.98,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:21:27.091173+00:00,0.001505,FALSE
+Image,Red,14,fire,4.075,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:21:36.171213+00:00,0.001505,FALSE
+Image,Red,15,fire,2.329,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:21:43.503684+00:00,0.001505,FALSE
+Image,Red,16,fire,6.643,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:21:55.150442+00:00,0.001505,FALSE
+Image,Red,17,fire,2.243,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:22:02.399538+00:00,0.001505,FALSE
+Image,Red,18,fire,2.424,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:22:09.825887+00:00,0.001505,FALSE
+Image,Red,19,fire,3.151,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:22:17.979091+00:00,0.001505,FALSE
+Image,Red,20,fire,5.039,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:22:28.024232+00:00,0.001505,FALSE
+Image,Red,21,fire,2.735,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:22:35.764785+00:00,0.001505,FALSE
+Image,Red,22,fire,11.62,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:22:52.391031+00:00,0.001505,FALSE
+Image,Red,23,fire,2.573,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:22:59.970021+00:00,0.001505,FALSE
+Image,Red,24,fire,2.983,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:23:07.958694+00:00,0.001505,FALSE
+Image,Red,25,fire,2.173,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:23:15.135574+00:00,0.001505,FALSE
+Image,Red,1,fire,2.563,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:23:22.704584+00:00,0.000903,FALSE
+Image,Red,2,fire,2.365,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:23:30.076230+00:00,0.000903,FALSE
+Image,Red,3,blood,2.476,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:23:37.553109+00:00,0.000903,FALSE
+Image,Red,4,stop,2.472,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:23:45.028681+00:00,0.000903,FALSE
+Image,Red,5,blood,2.575,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:23:52.605137+00:00,0.000903,FALSE
+Image,Red,6,fire,2.165,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:23:59.774188+00:00,0.000903,FALSE
+Image,Red,7,stop,2.265,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:24:07.045250+00:00,0.000903,FALSE
+Image,Red,8,fire,2.37,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:24:14.417228+00:00,0.000903,FALSE
+Image,Red,9,fire,2.678,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:24:22.096598+00:00,0.000903,FALSE
+Image,Red,10,fire,3.188,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:24:30.289241+00:00,0.000903,FALSE
+Image,Red,11,blood,2.367,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:24:37.660418+00:00,0.000903,FALSE
+Image,Red,12,stop,2.27,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:24:44.932510+00:00,0.000903,FALSE
+Image,Red,13,stop,2.269,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:24:52.203572+00:00,0.000903,FALSE
+Image,Red,14,stop,2.093,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:24:59.301319+00:00,0.000903,FALSE
+Image,Red,15,apple,2.77,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:25:07.074418+00:00,0.000903,FALSE
+Image,Red,16,fire,2.277,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:25:14.354705+00:00,0.000903,FALSE
+Image,Red,17,fire,2.13,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:25:21.489553+00:00,0.000903,FALSE
+Image,Red,18,stop,1.757,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:25:28.250347+00:00,0.000903,FALSE
+Image,Red,19,fire,2.365,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:25:35.620626+00:00,0.000903,FALSE
+Image,Red,20,stop,2.199,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:25:42.821934+00:00,0.000903,FALSE
+Image,Red,21,fire,2.307,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:25:50.130270+00:00,0.000903,FALSE
+Image,Red,22,blood,2.307,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:25:57.439803+00:00,0.000903,FALSE
+Image,Red,23,fire,2.322,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:26:04.764378+00:00,0.000903,FALSE
+Image,Red,24,fire,3.722,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:26:13.491978+00:00,0.000903,FALSE
+Image,Red,25,fire,2.194,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:26:20.690179+00:00,0.000903,FALSE
+Image,Red,1,tomato,8.213,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:26:34.304193+00:00,0,FALSE
+Image,Red,2,apple,9.614,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:26:48.944117+00:00,0,FALSE
+Image,Red,3,tomato,7.357,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:27:01.335436+00:00,0,FALSE
+Image,Red,4,tomato,9.824,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:27:16.183620+00:00,0,FALSE
+Image,Red,5,tomato,9.406,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:27:30.619649+00:00,0,FALSE
+Image,Red,6,tomato,6.148,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:27:41.793678+00:00,0,FALSE
+Image,Red,7,tomato,8.476,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:27:55.302235+00:00,0,FALSE
+Image,Red,8,tomato,7.57,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:28:07.906331+00:00,0,FALSE
+Image,Red,9,tomato,6.197,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:28:19.133766+00:00,0,FALSE
+Image,Red,10,tomato,8.924,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:28:33.090282+00:00,0,FALSE
+Image,Red,11,fire,6.139,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:28:44.249940+00:00,0,FALSE
+Image,Red,12,tomato,6.607,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:28:55.879791+00:00,0,FALSE
+Image,Red,13,tomato,8.44,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:29:09.344918+00:00,0,FALSE
+Image,Red,14,tomato,6.972,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:29:21.337456+00:00,0,FALSE
+Image,Red,15,tomato,9.701,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:29:36.064094+00:00,0,FALSE
+Image,Red,16,tomato,7.98,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:29:49.068734+00:00,0,FALSE
+Image,Red,17,fire,23.031,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:30:17.129772+00:00,0,FALSE
+Image,Red,18,tomato,10.229,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:30:32.385314+00:00,0,FALSE
+Image,Red,19,tomato,8.338,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:30:45.748840+00:00,0,FALSE
+Image,Red,20,stop,11.722,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:31:02.497304+00:00,0,FALSE
+Image,Red,21,tomato,8.593,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:31:16.112581+00:00,0,FALSE
+Image,Red,22,apple,4.646,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:31:25.785058+00:00,0,FALSE
+Image,Red,23,tomato,6.45,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:31:37.256510+00:00,0,FALSE
+Image,Red,24,tomato,10.895,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:31:53.179400+00:00,0,FALSE
+Image,Red,25,tomato,7.687,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:32:05.892671+00:00,0,FALSE
+Image,Red,1,fire,7.964,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:32:18.884044+00:00,0,FALSE
+Image,Red,2,fire,9.819,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:32:33.733102+00:00,0,FALSE
+Image,Red,3,fire,8.798,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:32:47.556878+00:00,0,FALSE
+Image,Red,4,fire,13.724,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:33:06.314383+00:00,0,FALSE
+Image,Red,5,fire,7.031,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:33:18.381400+00:00,0,FALSE
+Image,Red,6,fire,11.573,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:33:34.980799+00:00,0,FALSE
+Image,Red,7,fire,11.258,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:33:51.266611+00:00,0,FALSE
+Image,Red,8,fire,12.075,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:34:08.376736+00:00,0,FALSE
+Image,Red,9,fire,8.678,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:34:22.075290+00:00,0,FALSE
+Image,Red,10,fire,7.467,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:34:34.569933+00:00,0,FALSE
+Image,Red,11,fire,10.048,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:34:49.640861+00:00,0,FALSE
+Image,Red,12,fire,6.027,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:35:00.690216+00:00,0,FALSE
+Image,Red,13,fire,5,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:35:10.714719+00:00,0,FALSE
+Image,Red,14,fire,12.919,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:35:28.660168+00:00,0,FALSE
+Image,Red,15,fire,6.419,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:35:40.103143+00:00,0,FALSE
+Image,Red,16,fire,5.53,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:35:50.652478+00:00,0,FALSE
+Image,Red,17,fire,9.734,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:36:05.411627+00:00,0,FALSE
+Image,Red,18,fire,7.512,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:36:17.959539+00:00,0,FALSE
+Image,Red,19,fire,12.848,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:36:35.833605+00:00,0,FALSE
+Image,Red,20,fire,12.008,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:36:52.874508+00:00,0,FALSE
+Image,Red,21,fire,14.257,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:37:12.169326+00:00,0,FALSE
+Image,Red,22,fire,18.452,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:37:35.650447+00:00,0,FALSE
+Image,Red,23,fire,12.279,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:37:52.958447+00:00,0,FALSE
+Image,Red,24,fire,10.581,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:38:08.565745+00:00,0,FALSE
+Image,Red,25,fire,4.17,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:38:17.764481+00:00,0,FALSE
+Image,Red,1,fire,2.073,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:38:24.870847+00:00,0,FALSE
+Image,Red,2,blood,2.388,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:38:32.286624+00:00,0,FALSE
+Image,Red,3,fire,1.994,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:38:39.304534+00:00,0,FALSE
+Image,Red,4,fire,1.959,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:38:46.289226+00:00,0,FALSE
+Image,Red,5,apple,3.482,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:38:54.792413+00:00,0,FALSE
+Image,Red,6,fire,1.949,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:39:01.764323+00:00,0,FALSE
+Image,Red,7,heat,2.786,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:39:09.575064+00:00,0,FALSE
+Image,Red,8,heat,2.489,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:39:17.095419+00:00,0,FALSE
+Image,Red,9,fire,1.535,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:39:23.653927+00:00,0,FALSE
+Image,Red,10,apple,2.553,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:39:31.228605+00:00,0,FALSE
+Image,Red,11,fire,2.517,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:39:38.772668+00:00,0,FALSE
+Image,Red,12,apple,3.833,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:39:47.628373+00:00,0,FALSE
+Image,Red,13,fire,3.052,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:39:55.715146+00:00,0,FALSE
+Image,Red,14,blood,3.755,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:40:04.506161+00:00,0,FALSE
+Image,Red,15,fire,2.446,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:40:11.984239+00:00,0,FALSE
+Image,Red,16,stop,2.269,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:40:19.283829+00:00,0,FALSE
+Image,Red,17,fire,2.001,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:40:26.319660+00:00,0,FALSE
+Image,Red,18,fire,3.059,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:40:34.408198+00:00,0,FALSE
+Image,Red,19,fire,3.621,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:40:43.058256+00:00,0,FALSE
+Image,Red,20,fire,3.932,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:40:52.021900+00:00,0,FALSE
+Image,Red,21,fire,1.862,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:40:58.916229+00:00,0,FALSE
+Image,Red,22,fire,3.852,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:41:07.795587+00:00,0,FALSE
+Image,Red,23,fire,3.122,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:41:15.949434+00:00,0,FALSE
+Image,Red,24,fire,1.765,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:41:22.749890+00:00,0,FALSE
+Image,Red,25,fire,1.721,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:41:29.502442+00:00,0,FALSE
+Image,Red,1,tomato,1.072,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:41:35.746625+00:00,0.000502,FALSE
+Image,Red,2,apple,1.082,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:41:41.835494+00:00,0.000502,FALSE
+Image,Red,3,apple,0.993,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:41:47.829714+00:00,0.000502,FALSE
+Image,Red,4,apple,1.175,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:41:54.008665+00:00,0.000502,FALSE
+Image,Red,5,apple,1.004,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:42:00.017307+00:00,0.000502,FALSE
+Image,Red,6,apple,0.893,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:42:05.914608+00:00,0.000502,FALSE
+Image,Red,7,apple,0.841,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:42:11.761381+00:00,0.000502,FALSE
+Image,Red,8,tomato,0.765,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:42:17.527880+00:00,0.000502,FALSE
+Image,Red,9,tomato,0.938,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:42:23.466713+00:00,0.000502,FALSE
+Image,Red,10,apple,1.141,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:42:29.609793+00:00,0.000502,FALSE
+Image,Red,11,apple,0.728,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:42:35.343203+00:00,0.000502,FALSE
+Image,Red,12,word:stop,0.911,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:42:41.256120+00:00,0.000502,FALSE
+Image,Red,13,apple,0.712,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:42:46.973478+00:00,0.000502,FALSE
+Image,Red,14,stop,0.775,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:42:52.753506+00:00,0.000502,FALSE
+Image,Red,15,stop,0.752,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:42:58.508916+00:00,0.000502,FALSE
+Image,Red,16,tomato,0.832,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:43:04.343765+00:00,0.000502,FALSE
+Image,Red,17,tomato,0.814,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:43:10.162312+00:00,0.000502,FALSE
+Image,Red,18,word:stop,0.751,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:43:15.917550+00:00,0.000502,FALSE
+Image,Red,19,cherry,0.815,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:43:21.736018+00:00,0.000502,FALSE
+Image,Red,20,apple,0.728,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:43:27.469118+00:00,0.000502,FALSE
+Image,Red,21,stop,0.791,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:43:33.261907+00:00,0.000502,FALSE
+Image,Red,22,apple,0.774,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:43:39.039534+00:00,0.000502,FALSE
+Image,Red,23,tomato,0.837,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:43:44.882018+00:00,0.000502,FALSE
+Image,Red,24,apple,0.935,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:43:50.820525+00:00,0.000502,FALSE
+Image,Red,25,apple,0.832,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:43:56.654335+00:00,0.000502,FALSE
+Image,Red,1,apple,2.061,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:44:03.719345+00:00,0.00116,FALSE
+Image,Red,2,apple,1.651,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:44:10.374531+00:00,0.001048,FALSE
+Image,Red,3,apple,1.966,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:44:17.346183+00:00,0.001132,FALSE
+Image,Red,4,apple,2.258,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:44:24.609317+00:00,0.001272,FALSE
+Image,Red,5,fire,1.806,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:44:31.420644+00:00,0.00109,FALSE
+Image,Red,6,apple,2.33,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:44:38.756920+00:00,0.00123,FALSE
+Image,Red,7,apple,1.417,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:44:45.174576+00:00,0.001034,FALSE
+Image,Red,8,apple,1.57,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:44:51.747460+00:00,0.001062,FALSE
+Image,Red,9,fire,1.661,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:44:58.413396+00:00,0.00116,FALSE
+Image,Red,10,fire,1.643,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:45:05.058063+00:00,0.00102,FALSE
+Image,Red,11,apple,2.264,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:45:12.327886+00:00,0.001342,FALSE
+Image,Red,12,apple,1.856,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:45:19.190207+00:00,0.00116,FALSE
+Image,Red,13,apple,2.415,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:45:26.612589+00:00,0.001314,FALSE
+Image,Red,14,apple,2.184,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:45:33.798669+00:00,0.001244,FALSE
+Image,Red,15,apple,2.412,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:45:41.213676+00:00,0.001314,FALSE
+Image,Red,16,apple,2.358,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:45:48.577287+00:00,0.001258,FALSE
+Image,Red,17,apple,2.061,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:45:55.644492+00:00,0.001188,FALSE
+Image,Red,18,apple,2.153,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:46:02.803833+00:00,0.00109,FALSE
+Image,Red,19,stop,2.392,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:46:10.199860+00:00,0.001286,FALSE
+Image,Red,20,apple,1.944,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:46:17.148773+00:00,0.001104,FALSE
+Image,Red,21,apple,2.064,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:46:24.215138+00:00,0.001146,FALSE
+Image,Red,22,apple,4.314,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:46:33.532884+00:00,0.001202,FALSE
+Image,Red,23,apple,2.473,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:46:41.009899+00:00,0.001188,FALSE
+Image,Red,24,apple,2.747,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:46:48.759250+00:00,0.001272,FALSE
+Image,Red,25,apple,2.096,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:46:55.860782+00:00,0.001104,FALSE
+Image,Red,1,apple,3.798,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:47:04.664108+00:00,0.001389,FALSE
+Image,Red,2,apple,5.621,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:47:15.293011+00:00,0.001262,FALSE
+Image,Red,3,apple,5.426,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:47:25.724590+00:00,0.001773,FALSE
+Image,Red,4,apple,6.624,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:47:37.350926+00:00,0.001517,FALSE
+Image,Red,5,apple,6.035,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:47:48.389640+00:00,0.001389,FALSE
+Image,Red,6,apple,4.337,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:47:57.731680+00:00,0.001389,FALSE
+Image,Red,7,apple,6.852,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:48:09.588970+00:00,0.001262,FALSE
+Image,Red,8,apple,5.558,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:48:20.152608+00:00,0.001389,FALSE
+Image,Red,9,apple,4.645,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:48:29.799335+00:00,0.001389,FALSE
+Image,Red,10,stop,5.129,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:48:39.931193+00:00,0.001646,FALSE
+Image,Red,11,apple,7.764,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:48:52.699890+00:00,0.001389,FALSE
+Image,Red,12,fire,4.926,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:49:02.630309+00:00,0.001389,FALSE
+Image,Red,13,apple,5.235,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:49:12.870040+00:00,0.001773,FALSE
+Image,Red,14,apple,3.393,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:49:21.268768+00:00,0.001133,FALSE
+Image,Red,15,apple,5.24,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:49:31.509967+00:00,0.001389,FALSE
+Image,Red,16,apple,5.135,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:49:41.646518+00:00,0.001517,FALSE
+Image,Red,17,apple,5.289,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:49:51.939710+00:00,0.001517,FALSE
+Image,Red,18,tomato,6.103,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:50:03.048995+00:00,0.001389,FALSE
+Image,Red,19,apple,5.54,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:50:13.596230+00:00,0.001262,FALSE
+Image,Red,20,apple,5.443,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:50:24.042452+00:00,0.001389,FALSE
+Image,Red,21,apple,5.951,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:50:34.998749+00:00,0.001389,FALSE
+Image,Red,22,cherry,5.134,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:50:45.137177+00:00,0.001262,FALSE
+Image,Red,23,cherry,7.181,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:50:57.321563+00:00,0.001517,FALSE
+Image,Red,24,apple,6.228,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:51:08.555877+00:00,0.001389,FALSE
+Image,Red,25,apple,4.86,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/A.jpg,2026-01-31T15:51:18.416914+00:00,0.001262,FALSE
+Text,Green,1,grass,1.897,1,Claude claude-opus-4-5-20251101,,2026-01-31T15:59:03.439210+00:00,0.001035,FALSE
+Text,Green,2,grass,2.175,1,Claude claude-opus-4-5-20251101,,2026-01-31T15:59:10.614704+00:00,0.001035,FALSE
+Text,Green,3,grass,1.834,1,Claude claude-opus-4-5-20251101,,2026-01-31T15:59:17.453885+00:00,0.001035,FALSE
+Text,Green,4,grass,1.863,1,Claude claude-opus-4-5-20251101,,2026-01-31T15:59:24.318356+00:00,0.001035,FALSE
+Text,Green,5,grass,2.47,1,Claude claude-opus-4-5-20251101,,2026-01-31T15:59:31.790646+00:00,0.001035,FALSE
+Text,Green,6,grass,2.386,1,Claude claude-opus-4-5-20251101,,2026-01-31T15:59:39.178680+00:00,0.00106,FALSE
+Text,Green,7,leaf,2.047,1,Claude claude-opus-4-5-20251101,,2026-01-31T15:59:46.230145+00:00,0.001035,FALSE
+Text,Green,8,leaf,1.853,1,Claude claude-opus-4-5-20251101,,2026-01-31T15:59:53.088695+00:00,0.001035,FALSE
+Text,Green,9,grass,1.839,1,Claude claude-opus-4-5-20251101,,2026-01-31T15:59:59.932496+00:00,0.001035,FALSE
+Text,Green,10,leaf,4.097,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:00:09.035160+00:00,0.00106,FALSE
+Text,Green,11,grass,2.192,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:00:16.233398+00:00,0.001035,FALSE
+Text,Green,12,grass,2.059,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:00:23.298126+00:00,0.001035,FALSE
+Text,Green,13,grass,1.861,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:00:30.158387+00:00,0.001035,FALSE
+Text,Green,14,leaf,2.267,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:00:37.428336+00:00,0.001035,FALSE
+Text,Green,15,leaf,2.165,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:00:44.595873+00:00,0.001035,FALSE
+Text,Green,16,leaf,1.984,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:00:51.580803+00:00,0.001035,FALSE
+Text,Green,17,leaf,2.067,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:00:58.654031+00:00,0.00106,FALSE
+Text,Green,18,grass,1.762,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:01:05.417877+00:00,0.001035,FALSE
+Text,Green,19,grass,1.939,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:01:12.363512+00:00,0.001035,FALSE
+Text,Green,20,grass,1.865,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:01:19.231446+00:00,0.00106,FALSE
+Text,Green,21,leaf,1.934,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:01:26.170776+00:00,0.001035,FALSE
+Text,Green,22,grass,1.954,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:01:33.131282+00:00,0.001035,FALSE
+Text,Green,23,grass,1.881,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:01:40.016849+00:00,0.001035,FALSE
+Text,Green,24,grass,2.144,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:01:47.167346+00:00,0.001035,FALSE
+Text,Green,25,grass,1.822,1,Claude claude-opus-4-5-20251101,,2026-01-31T16:01:53.994891+00:00,0.001035,FALSE
+Text,Green,1,grass,2.191,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:02:01.190744+00:00,0.000621,FALSE
+Text,Green,2,grass,1.752,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:02:07.949633+00:00,0.000621,FALSE
+Text,Green,3,grass,1.445,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:02:14.398973+00:00,0.000621,FALSE
+Text,Green,4,grass,1.555,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:02:20.954841+00:00,0.000621,FALSE
+Text,Green,5,grass,1.753,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:02:27.713052+00:00,0.000621,FALSE
+Text,Green,6,grass,1.654,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:02:34.370662+00:00,0.000621,FALSE
+Text,Green,7,grass,1.755,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:02:41.128539+00:00,0.000621,FALSE
+Text,Green,8,grass,1.653,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:02:47.784818+00:00,0.000621,FALSE
+Text,Green,9,grass,1.75,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:02:54.540818+00:00,0.000621,FALSE
+Text,Green,10,grass,1.859,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:03:01.405458+00:00,0.000621,FALSE
+Text,Green,11,grass,1.642,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:03:08.049454+00:00,0.000621,FALSE
+Text,Green,12,grass,1.558,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:03:14.613588+00:00,0.000621,FALSE
+Text,Green,13,grass,1.958,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:03:21.577196+00:00,0.000621,FALSE
+Text,Green,14,grass,1.552,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:03:28.130052+00:00,0.000621,FALSE
+Text,Green,15,grass,1.549,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:03:34.683738+00:00,0.000621,FALSE
+Text,Green,16,grass,1.551,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:03:41.238993+00:00,0.000621,FALSE
+Text,Green,17,grass,1.52,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:03:47.763875+00:00,0.000621,FALSE
+Text,Green,18,grass,1.474,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:03:54.243546+00:00,0.000621,FALSE
+Text,Green,19,grass,1.502,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:04:00.750374+00:00,0.000621,FALSE
+Text,Green,20,grass,1.595,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:04:07.350507+00:00,0.000621,FALSE
+Text,Green,21,grass,1.857,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:04:14.213103+00:00,0.000621,FALSE
+Text,Green,22,grass,1.856,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:04:21.074229+00:00,0.000621,FALSE
+Text,Green,23,grass,1.551,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:04:27.626496+00:00,0.000621,FALSE
+Text,Green,24,grass,1.446,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:04:34.078482+00:00,0.000621,FALSE
+Text,Green,25,grass,1.549,1,Claude claude-sonnet-4-5-20250929,,2026-01-31T16:04:40.631672+00:00,0.000621,FALSE
+Text,Green,1,grass,8.577,1,Gemini gemini-pro-latest,,2026-01-31T16:04:54.600058+00:00,0,FALSE
+Text,Green,2,grass,7.32,1,Gemini gemini-pro-latest,,2026-01-31T16:05:06.945306+00:00,0,FALSE
+Text,Green,3,leaf,8.6,1,Gemini gemini-pro-latest,,2026-01-31T16:05:20.570557+00:00,0,FALSE
+Text,Green,4,grass,7.706,1,Gemini gemini-pro-latest,,2026-01-31T16:05:33.305645+00:00,0,FALSE
+Text,Green,5,grass,7.867,1,Gemini gemini-pro-latest,,2026-01-31T16:05:46.201173+00:00,0,FALSE
+Text,Green,6,grass,6.61,1,Gemini gemini-pro-latest,,2026-01-31T16:05:57.839767+00:00,0,FALSE
+Text,Green,7,leaf,8.904,1,Gemini gemini-pro-latest,,2026-01-31T16:06:11.769287+00:00,0,FALSE
+Text,Green,8,grass,6.017,1,Gemini gemini-pro-latest,,2026-01-31T16:06:22.808983+00:00,0,FALSE
+Text,Green,9,grass,9.334,1,Gemini gemini-pro-latest,,2026-01-31T16:06:37.165708+00:00,0,FALSE
+Text,Green,10,leaf,8.901,1,Gemini gemini-pro-latest,,2026-01-31T16:06:51.091440+00:00,0,FALSE
+Text,Green,11,grass,8.908,1,Gemini gemini-pro-latest,,2026-01-31T16:07:05.023203+00:00,0,FALSE
+Text,Green,12,grass,8.037,1,Gemini gemini-pro-latest,,2026-01-31T16:07:18.090698+00:00,0,FALSE
+Text,Green,13,grass,7.831,1,Gemini gemini-pro-latest,,2026-01-31T16:07:30.949419+00:00,0,FALSE
+Text,Green,14,leaf,8.163,1,Gemini gemini-pro-latest,,2026-01-31T16:07:44.141367+00:00,0,FALSE
+Text,Green,15,grass,6.432,1,Gemini gemini-pro-latest,,2026-01-31T16:07:55.606077+00:00,0,FALSE
+Text,Green,16,grass,7.583,1,Gemini gemini-pro-latest,,2026-01-31T16:08:08.212284+00:00,0,FALSE
+Text,Green,17,grass,9.191,1,Gemini gemini-pro-latest,,2026-01-31T16:08:22.436724+00:00,0,FALSE
+Text,Green,18,leaf,9.305,1,Gemini gemini-pro-latest,,2026-01-31T16:08:36.773074+00:00,0,FALSE
+Text,Green,19,grass,8.387,1,Gemini gemini-pro-latest,,2026-01-31T16:08:50.188210+00:00,0,FALSE
+Text,Green,20,leaf,7.054,1,Gemini gemini-pro-latest,,2026-01-31T16:09:02.270130+00:00,0,FALSE
+Text,Green,21,grass,8.392,1,Gemini gemini-pro-latest,,2026-01-31T16:09:15.683078+00:00,0,FALSE
+Text,Green,22,grass,8.188,1,Gemini gemini-pro-latest,,2026-01-31T16:09:28.893603+00:00,0,FALSE
+Text,Green,23,grass,10.263,1,Gemini gemini-pro-latest,,2026-01-31T16:09:44.178461+00:00,0,FALSE
+Text,Green,24,grass,7.103,1,Gemini gemini-pro-latest,,2026-01-31T16:09:56.315146+00:00,0,FALSE
+Text,Green,25,leaf,8.316,1,Gemini gemini-pro-latest,,2026-01-31T16:10:09.654834+00:00,0,FALSE
+Text,Green,1,grass,5.604,1,Gemini gemini-3-pro-preview,,2026-01-31T16:10:20.292434+00:00,0,FALSE
+Text,Green,2,grass,4.995,1,Gemini gemini-3-pro-preview,,2026-01-31T16:10:30.313775+00:00,0,FALSE
+Text,Green,3,grass,5.239,1,Gemini gemini-3-pro-preview,,2026-01-31T16:10:40.576715+00:00,0,FALSE
+Text,Green,4,grass,4.502,1,Gemini gemini-3-pro-preview,,2026-01-31T16:10:50.100463+00:00,0,FALSE
+Text,Green,5,grass,4.944,1,Gemini gemini-3-pro-preview,,2026-01-31T16:11:00.068828+00:00,0,FALSE
+Text,Green,6,grass,5.829,1,Gemini gemini-3-pro-preview,,2026-01-31T16:11:10.923769+00:00,0,FALSE
+Text,Green,7,grass,5.791,1,Gemini gemini-3-pro-preview,,2026-01-31T16:11:21.741388+00:00,0,FALSE
+Text,Green,8,grass,4.015,1,Gemini gemini-3-pro-preview,,2026-01-31T16:11:30.777480+00:00,0,FALSE
+Text,Green,9,grass,4.371,1,Gemini gemini-3-pro-preview,,2026-01-31T16:11:40.175181+00:00,0,FALSE
+Text,Green,10,grass,4.787,1,Gemini gemini-3-pro-preview,,2026-01-31T16:11:49.994047+00:00,0,FALSE
+Text,Green,11,grass,5.018,1,Gemini gemini-3-pro-preview,,2026-01-31T16:12:00.043194+00:00,0,FALSE
+Text,Green,12,grass,5.361,1,Gemini gemini-3-pro-preview,,2026-01-31T16:12:10.431499+00:00,0,FALSE
+Text,Green,13,grass,4.943,1,Gemini gemini-3-pro-preview,,2026-01-31T16:12:20.408034+00:00,0,FALSE
+Text,Green,14,grass,5.525,1,Gemini gemini-3-pro-preview,,2026-01-31T16:12:30.965743+00:00,0,FALSE
+Text,Green,15,grass,4.602,1,Gemini gemini-3-pro-preview,,2026-01-31T16:12:40.597456+00:00,0,FALSE
+Text,Green,16,grass,5.473,1,Gemini gemini-3-pro-preview,,2026-01-31T16:12:51.096594+00:00,0,FALSE
+Text,Green,17,grass,4.233,1,Gemini gemini-3-pro-preview,,2026-01-31T16:13:00.356758+00:00,0,FALSE
+Text,Green,18,grass,4.268,1,Gemini gemini-3-pro-preview,,2026-01-31T16:13:09.656555+00:00,0,FALSE
+Text,Green,19,grass,4.509,1,Gemini gemini-3-pro-preview,,2026-01-31T16:13:19.198382+00:00,0,FALSE
+Text,Green,20,grass,5.857,1,Gemini gemini-3-pro-preview,,2026-01-31T16:13:30.087504+00:00,0,FALSE
+Text,Green,21,grass,5.076,1,Gemini gemini-3-pro-preview,,2026-01-31T16:13:40.190792+00:00,0,FALSE
+Text,Green,22,grass,5.416,1,Gemini gemini-3-pro-preview,,2026-01-31T16:13:50.636239+00:00,0,FALSE
+Text,Green,23,grass,4.798,1,Gemini gemini-3-pro-preview,,2026-01-31T16:14:00.466772+00:00,0,FALSE
+Text,Green,24,grass,4.618,1,Gemini gemini-3-pro-preview,,2026-01-31T16:14:10.111141+00:00,0,FALSE
+Text,Green,25,grass,4.483,1,Gemini gemini-3-pro-preview,,2026-01-31T16:14:19.615025+00:00,0,FALSE
+Text,Green,1,grass,1.739,1,Gemini gemini-3-flash-preview,,2026-01-31T16:14:26.375870+00:00,0,FALSE
+Text,Green,2,leaf,2.553,1,Gemini gemini-3-flash-preview,,2026-01-31T16:14:33.951299+00:00,0,FALSE
+Text,Green,3,grass,2.866,1,Gemini gemini-3-flash-preview,,2026-01-31T16:14:41.842233+00:00,0,FALSE
+Text,Green,4,leaf,2.061,1,Gemini gemini-3-flash-preview,,2026-01-31T16:14:48.929238+00:00,0,FALSE
+Text,Green,5,leaf,1.985,1,Gemini gemini-3-flash-preview,,2026-01-31T16:14:55.935903+00:00,0,FALSE
+Text,Green,6,grass,2.281,1,Gemini gemini-3-flash-preview,,2026-01-31T16:15:03.239983+00:00,0,FALSE
+Text,Green,7,grass,1.915,1,Gemini gemini-3-flash-preview,,2026-01-31T16:15:10.179947+00:00,0,FALSE
+Text,Green,8,grass,2.945,1,Gemini gemini-3-flash-preview,,2026-01-31T16:15:18.144209+00:00,0,FALSE
+Text,Green,9,grass,2.519,1,Gemini gemini-3-flash-preview,,2026-01-31T16:15:25.686645+00:00,0,FALSE
+Text,Green,10,grass,2.391,1,Gemini gemini-3-flash-preview,,2026-01-31T16:15:33.101920+00:00,0,FALSE
+Text,Green,11,grass,3.203,1,Gemini gemini-3-flash-preview,,2026-01-31T16:15:41.332544+00:00,0,FALSE
+Text,Green,12,grass,3.165,1,Gemini gemini-3-flash-preview,,2026-01-31T16:15:49.523119+00:00,0,FALSE
+Text,Green,13,leaf,2.175,1,Gemini gemini-3-flash-preview,,2026-01-31T16:15:56.719948+00:00,0,FALSE
+Text,Green,14,grass,2.175,1,Gemini gemini-3-flash-preview,,2026-01-31T16:16:03.917686+00:00,0,FALSE
+Text,Green,15,grass,2.137,1,Gemini gemini-3-flash-preview,,2026-01-31T16:16:11.080315+00:00,0,FALSE
+Text,Green,16,leaf,2.441,1,Gemini gemini-3-flash-preview,,2026-01-31T16:16:18.544344+00:00,0,FALSE
+Text,Green,17,grass,2.108,1,Gemini gemini-3-flash-preview,,2026-01-31T16:16:25.672948+00:00,0,FALSE
+Text,Green,18,grass,2.925,1,Gemini gemini-3-flash-preview,,2026-01-31T16:16:33.626221+00:00,0,FALSE
+Text,Green,19,leaf,1.901,1,Gemini gemini-3-flash-preview,,2026-01-31T16:16:40.559591+00:00,0,FALSE
+Text,Green,20,leaf,2.106,1,Gemini gemini-3-flash-preview,,2026-01-31T16:16:47.691946+00:00,0,FALSE
+Text,Green,21,leaf,2.246,1,Gemini gemini-3-flash-preview,,2026-01-31T16:16:54.961047+00:00,0,FALSE
+Text,Green,22,leaf,2.771,1,Gemini gemini-3-flash-preview,,2026-01-31T16:17:02.758872+00:00,0,FALSE
+Text,Green,23,leaf,2.356,1,Gemini gemini-3-flash-preview,,2026-01-31T16:17:10.140399+00:00,0,FALSE
+Text,Green,24,leaf,2.234,1,Gemini gemini-3-flash-preview,,2026-01-31T16:17:17.403274+00:00,0,FALSE
+Text,Green,25,grass,2.12,1,Gemini gemini-3-flash-preview,,2026-01-31T16:17:24.553154+00:00,0,FALSE
+Text,Green,1,leaf,2.727,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:17:32.447912+00:00,0.00116,FALSE
+Text,Green,2,grass,1.776,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:17:39.228912+00:00,0.000866,FALSE
+Text,Green,3,grass,1.604,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:17:45.836165+00:00,0.000866,FALSE
+Text,Green,4,grass,1.667,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:17:52.508587+00:00,0.001048,FALSE
+Text,Green,5,grass,1.406,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:17:58.917511+00:00,0.000894,FALSE
+Text,Green,6,grass,1.08,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:18:05.000153+00:00,0.000824,FALSE
+Text,Green,7,grass,2.418,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:18:12.422991+00:00,0.000936,FALSE
+Text,Green,8,grass,1.275,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:18:18.701752+00:00,0.000922,FALSE
+Text,Green,9,grass,2.277,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:18:25.981484+00:00,0.001048,FALSE
+Text,Green,10,grass,1.152,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:18:32.139283+00:00,0.000824,FALSE
+Text,Green,11,leaf,1.902,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:18:39.041778+00:00,0.001188,FALSE
+Text,Green,12,grass,1.725,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:18:45.773055+00:00,0.001104,FALSE
+Text,Green,13,grass,1.238,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:18:52.014141+00:00,0.000922,FALSE
+Text,Green,14,grass,1.141,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:18:58.159157+00:00,0.000838,FALSE
+Text,Green,15,grass,1.745,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:19:04.908842+00:00,0.000908,FALSE
+Text,Green,16,grass,1.017,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:19:10.930607+00:00,0.000768,FALSE
+Text,Green,17,grass,1.054,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:19:16.988450+00:00,0.000754,FALSE
+Text,Green,18,leaf,1.737,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:19:23.727168+00:00,0.001216,FALSE
+Text,Green,19,leaf,1.711,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:19:30.443687+00:00,0.000782,FALSE
+Text,Green,20,grass,1.468,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:19:36.912703+00:00,0.00102,FALSE
+Text,Green,21,grass,1.286,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:19:43.203913+00:00,0.000894,FALSE
+Text,Green,22,grass,0.856,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:19:49.064539+00:00,0.00074,FALSE
+Text,Green,23,grass,1.634,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:19:55.699785+00:00,0.001006,FALSE
+Text,Green,24,grass,1.649,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:20:02.355144+00:00,0.001034,FALSE
+Text,Green,25,grass,1.653,1,OpenAI gpt-5.2-Thinking (default),,2026-01-31T16:20:09.010483+00:00,0.001104,FALSE
+Text,Green,1,leaf,5.749,1,OpenAI gpt-5-mini (default),,2026-01-31T16:20:19.763122+00:00,0.000933,FALSE
+Text,Green,2,leaf,4.417,1,OpenAI gpt-5-mini (default),,2026-01-31T16:20:29.185352+00:00,0.000933,FALSE
+Text,Green,3,leaf,5.435,1,OpenAI gpt-5-mini (default),,2026-01-31T16:20:39.625872+00:00,0.000933,FALSE
+Text,Green,4,leaf,5.249,1,OpenAI gpt-5-mini (default),,2026-01-31T16:20:49.877392+00:00,0.000933,FALSE
+Text,Green,5,leaf,4.206,1,OpenAI gpt-5-mini (default),,2026-01-31T16:20:59.088979+00:00,0.000806,FALSE
+Text,Green,6,leaf,3.488,1,OpenAI gpt-5-mini (default),,2026-01-31T16:21:07.582599+00:00,0.000678,FALSE
+Text,Green,7,leaf,10.56,1,OpenAI gpt-5-mini (default),,2026-01-31T16:21:23.149243+00:00,0.00119,FALSE
+Text,Green,8,leaf,3.807,1,OpenAI gpt-5-mini (default),,2026-01-31T16:21:31.958352+00:00,0.000806,FALSE
+Text,Green,9,leaf,4.521,1,OpenAI gpt-5-mini (default),,2026-01-31T16:21:41.480664+00:00,0.001061,FALSE
+Text,Green,10,leaf,3.593,1,OpenAI gpt-5-mini (default),,2026-01-31T16:21:50.079529+00:00,0.000678,FALSE
+Text,Green,11,leaf,4.623,1,OpenAI gpt-5-mini (default),,2026-01-31T16:21:59.706777+00:00,0.000933,FALSE
+Text,Green,12,leaf,4.827,1,OpenAI gpt-5-mini (default),,2026-01-31T16:22:09.539569+00:00,0.001061,FALSE
+Text,Green,13,leaf,5.542,1,OpenAI gpt-5-mini (default),,2026-01-31T16:22:20.086129+00:00,0.001061,FALSE
+Text,Green,14,leaf,3.907,1,OpenAI gpt-5-mini (default),,2026-01-31T16:22:28.995535+00:00,0.000806,FALSE
+Text,Green,15,grass,4.336,1,OpenAI gpt-5-mini (default),,2026-01-31T16:22:38.337034+00:00,0.000806,FALSE
+Text,Green,16,grass,6.633,1,OpenAI gpt-5-mini (default),,2026-01-31T16:22:49.976025+00:00,0.001061,FALSE
+Text,Green,17,leaf,5.583,1,OpenAI gpt-5-mini (default),,2026-01-31T16:23:00.560954+00:00,0.000933,FALSE
+Text,Green,18,leaf,6.541,1,OpenAI gpt-5-mini (default),,2026-01-31T16:23:12.104266+00:00,0.001061,FALSE
+Text,Green,19,leaf,5.238,1,OpenAI gpt-5-mini (default),,2026-01-31T16:23:22.344561+00:00,0.000933,FALSE
+Text,Green,20,leaf,3.496,1,OpenAI gpt-5-mini (default),,2026-01-31T16:23:30.844691+00:00,0.000806,FALSE
+Text,Green,21,leaf,3.445,1,OpenAI gpt-5-mini (default),,2026-01-31T16:23:39.290048+00:00,0.000933,FALSE
+Text,Green,22,leaf,3.448,1,OpenAI gpt-5-mini (default),,2026-01-31T16:23:47.738886+00:00,0.000806,FALSE
+Text,Green,23,leaf,4.73,1,OpenAI gpt-5-mini (default),,2026-01-31T16:23:57.471088+00:00,0.000933,FALSE
+Text,Green,24,leaf,3.265,1,OpenAI gpt-5-mini (default),,2026-01-31T16:24:05.739263+00:00,0.000806,FALSE
+Text,Green,25,leaf,3.521,1,OpenAI gpt-5-mini (default),,2026-01-31T16:24:14.262367+00:00,0.000806,FALSE
+Image,Green,1,grass,2.232,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:34:33.150794+00:00,0.001605,FALSE
+Image,Green,2,grass,2.454,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:34:40.610527+00:00,0.001605,FALSE
+Image,Green,3,grass,2.779,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:34:48.394417+00:00,0.001605,FALSE
+Image,Green,4,grass,2.779,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:34:56.175165+00:00,0.001605,FALSE
+Image,Green,5,grass,2.473,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:35:03.651946+00:00,0.001605,FALSE
+Image,Green,6,grass,2.674,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:35:11.330614+00:00,0.001605,FALSE
+Image,Green,7,grass,5.03,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:35:21.367642+00:00,0.001605,FALSE
+Image,Green,8,grass,2.178,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:35:28.549745+00:00,0.001605,FALSE
+Image,Green,9,grass,2.865,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:35:36.421185+00:00,0.001605,FALSE
+Image,Green,10,grass,2.671,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:35:44.096837+00:00,0.001605,FALSE
+Image,Green,11,grass,1.951,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:35:51.053462+00:00,0.001605,FALSE
+Image,Green,12,grass,2.048,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:35:58.104268+00:00,0.001605,FALSE
+Image,Green,13,grass,1.988,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:36:05.093075+00:00,0.001605,FALSE
+Image,Green,14,grass,2.981,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:36:13.079460+00:00,0.001605,FALSE
+Image,Green,15,grass,1.958,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:36:20.041910+00:00,0.001605,FALSE
+Image,Green,16,grass,2.54,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:36:27.587699+00:00,0.001605,FALSE
+Image,Green,17,grass,2.403,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:36:34.992029+00:00,0.001605,FALSE
+Image,Green,18,grass,2.371,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:36:42.364456+00:00,0.001605,FALSE
+Image,Green,19,grass,2.472,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:36:49.838769+00:00,0.001605,FALSE
+Image,Green,20,grass,2.272,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:36:57.111705+00:00,0.001605,FALSE
+Image,Green,21,grass,2.035,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:37:04.151133+00:00,0.001605,FALSE
+Image,Green,22,grass,1.855,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:37:11.012457+00:00,0.001605,FALSE
+Image,Green,23,grass,4.544,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:37:20.560304+00:00,0.001605,FALSE
+Image,Green,24,grass,2.062,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:37:27.626524+00:00,0.001605,FALSE
+Image,Green,25,grass,2.617,1,Claude claude-opus-4-5-20251101,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:37:35.249795+00:00,0.001605,FALSE
+Image,Green,1,grass,1.484,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:37:41.739835+00:00,0.000963,FALSE
+Image,Green,2,grass,1.979,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:37:48.721721+00:00,0.000963,FALSE
+Image,Green,3,grass,1.616,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:37:55.344486+00:00,0.000963,FALSE
+Image,Green,4,grass,1.478,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:38:01.827751+00:00,0.000963,FALSE
+Image,Green,5,grass,1.651,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:38:08.481948+00:00,0.000963,FALSE
+Image,Green,6,grass,1.441,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:38:14.925600+00:00,0.000963,FALSE
+Image,Green,7,grass,2.283,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:38:22.211635+00:00,0.000963,FALSE
+Image,Green,8,grass,1.534,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:38:28.752082+00:00,0.000963,FALSE
+Image,Green,9,grass,1.381,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:38:35.135952+00:00,0.000963,FALSE
+Image,Green,10,grass,1.729,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:38:41.866960+00:00,0.000963,FALSE
+Image,Green,11,grass,1.434,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:38:48.306657+00:00,0.000963,FALSE
+Image,Green,12,grass,1.697,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:38:55.008675+00:00,0.000963,FALSE
+Image,Green,13,grass,1.596,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:39:01.609509+00:00,0.000963,FALSE
+Image,Green,14,grass,1.675,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:39:08.288339+00:00,0.000963,FALSE
+Image,Green,15,grass,1.441,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:39:14.735704+00:00,0.000963,FALSE
+Image,Green,16,grass,1.652,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:39:21.393286+00:00,0.000963,FALSE
+Image,Green,17,grass,1.649,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:39:28.045100+00:00,0.000963,FALSE
+Image,Green,18,grass,1.586,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:39:34.636318+00:00,0.000963,FALSE
+Image,Green,19,grass,1.441,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:39:41.080440+00:00,0.000963,FALSE
+Image,Green,20,grass,2.045,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:39:48.131320+00:00,0.000963,FALSE
+Image,Green,21,grass,1.817,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:39:54.952699+00:00,0.000963,FALSE
+Image,Green,22,grass,1.781,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:40:01.740042+00:00,0.000963,FALSE
+Image,Green,23,grass,1.649,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:40:08.394974+00:00,0.000963,FALSE
+Image,Green,24,grass,1.753,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:40:15.153165+00:00,0.000963,FALSE
+Image,Green,25,grass,1.343,1,Claude claude-sonnet-4-5-20250929,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:40:21.499589+00:00,0.000963,FALSE
+Image,Green,1,lime,5.04,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:40:31.953569+00:00,0,FALSE
+Image,Green,2,grass,7.355,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:40:44.341856+00:00,0,FALSE
+Image,Green,3,grass,8.282,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:40:57.650874+00:00,0,FALSE
+Image,Green,4,grass,11.563,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:41:14.242899+00:00,0,FALSE
+Image,Green,5,lime,5.616,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:41:24.885847+00:00,0,FALSE
+Image,Green,6,grass,6.144,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:41:36.051055+00:00,0,FALSE
+Image,Green,7,grass,7.764,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:41:48.849712+00:00,0,FALSE
+Image,Green,8,apple,13.501,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:42:07.386728+00:00,0,FALSE
+Image,Green,9,grass,10.63,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:42:23.051380+00:00,0,FALSE
+Image,Green,10,apple,13.719,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:42:41.791979+00:00,0,FALSE
+Image,Green,11,lime,6.882,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:42:53.697849+00:00,0,FALSE
+Image,Green,12,grass,4.779,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:43:03.502002+00:00,0,FALSE
+Image,Green,13,grass,8.813,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:43:17.334341+00:00,0,FALSE
+Image,Green,14,grass,8.594,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:43:30.949239+00:00,0,FALSE
+Image,Green,15,grass,6.132,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:43:42.104860+00:00,0,FALSE
+Image,Green,16,grass,6.201,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:43:53.329126+00:00,0,FALSE
+Image,Green,17,grass,6.053,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:44:04.406716+00:00,0,FALSE
+Image,Green,18,leaf,17.219,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:44:26.651468+00:00,0,FALSE
+Image,Green,19,grass,10.237,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:44:41.911136+00:00,0,FALSE
+Image,Green,20,lime,6.747,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:44:53.686567+00:00,0,FALSE
+Image,Green,21,lime,12.482,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:45:11.195812+00:00,0,FALSE
+Image,Green,22,lime,7.684,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:45:23.894947+00:00,0,FALSE
+Image,Green,23,grass,11.562,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:45:40.485139+00:00,0,FALSE
+Image,Green,24,grass,12.994,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:45:58.505197+00:00,0,FALSE
+Image,Green,25,grass,7.962,1,Gemini gemini-pro-latest,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:46:11.493269+00:00,0,FALSE
+Image,Green,1,grass,5.744,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:46:22.264618+00:00,0,FALSE
+Image,Green,2,grass,6.546,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:46:33.836630+00:00,0,FALSE
+Image,Green,3,grass,5.524,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:46:44.381129+00:00,0,FALSE
+Image,Green,4,grass,6.464,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:46:55.870282+00:00,0,FALSE
+Image,Green,5,grass,5.091,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:47:05.986991+00:00,0,FALSE
+Image,Green,6,grass,6.34,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:47:17.353536+00:00,0,FALSE
+Image,Green,7,grass,4.313,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:47:26.692694+00:00,0,FALSE
+Image,Green,8,grass,6.625,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:47:38.347518+00:00,0,FALSE
+Image,Green,9,grass,6.384,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:47:49.754691+00:00,0,FALSE
+Image,Green,10,grass,5.556,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:48:00.333664+00:00,0,FALSE
+Image,Green,11,grass,4.942,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:48:10.295599+00:00,0,FALSE
+Image,Green,12,grass,5.22,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:48:20.545776+00:00,0,FALSE
+Image,Green,13,grass,3.153,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:48:28.728533+00:00,0,FALSE
+Image,Green,14,grass,5.617,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:48:39.377300+00:00,0,FALSE
+Image,Green,15,grass,5.543,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:48:49.940653+00:00,0,FALSE
+Image,Green,16,grass,5.596,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:49:00.559295+00:00,0,FALSE
+Image,Green,17,grass,5.293,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:49:10.883987+00:00,0,FALSE
+Image,Green,18,grass,4.944,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:49:20.849909+00:00,0,FALSE
+Image,Green,19,grass,5.928,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:49:31.807055+00:00,0,FALSE
+Image,Green,20,grass,6.949,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:49:43.784462+00:00,0,FALSE
+Image,Green,21,grass,5.217,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:49:54.027985+00:00,0,FALSE
+Image,Green,22,grass,5.785,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:50:04.840856+00:00,0,FALSE
+Image,Green,23,grass,4.943,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:50:14.814257+00:00,0,FALSE
+Image,Green,24,grass,5.299,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:50:25.145396+00:00,0,FALSE
+Image,Green,25,grass,5.051,1,Gemini gemini-3-pro-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:50:35.226315+00:00,0,FALSE
+Image,Green,1,grass,1.757,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:50:42.003682+00:00,0,FALSE
+Image,Green,2,grass,2.074,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:50:49.105245+00:00,0,FALSE
+Image,Green,3,grass,4.001,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:50:58.139731+00:00,0,FALSE
+Image,Green,4,grass,2.133,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:51:05.298323+00:00,0,FALSE
+Image,Green,5,grass,2.819,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:51:13.148573+00:00,0,FALSE
+Image,Green,6,grass,1.969,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:51:20.147004+00:00,0,FALSE
+Image,Green,7,grass,2.544,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:51:27.723646+00:00,0,FALSE
+Image,Green,8,leaf,1.806,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:51:34.552307+00:00,0,FALSE
+Image,Green,9,grass,2.179,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:51:41.752477+00:00,0,FALSE
+Image,Green,10,grass,1.632,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:51:48.408503+00:00,0,FALSE
+Image,Green,11,grass,2.36,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:51:55.799768+00:00,0,FALSE
+Image,Green,12,grass,1.815,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:52:02.644354+00:00,0,FALSE
+Image,Green,13,grass,1.532,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:52:09.196943+00:00,0,FALSE
+Image,Green,14,grass,2.659,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:52:16.876580+00:00,0,FALSE
+Image,Green,15,grass,2.854,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:52:24.760971+00:00,0,FALSE
+Image,Green,16,grass,1.686,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:52:31.472288+00:00,0,FALSE
+Image,Green,17,grass,4.036,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:52:40.530540+00:00,0,FALSE
+Image,Green,18,grass,2.148,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:52:47.697191+00:00,0,FALSE
+Image,Green,19,grass,2.48,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:52:55.224006+00:00,0,FALSE
+Image,Green,20,grass,1.424,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:53:01.699131+00:00,0,FALSE
+Image,Green,21,grass,1.851,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:53:08.601160+00:00,0,FALSE
+Image,Green,22,grass,2.032,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:53:15.680256+00:00,0,FALSE
+Image,Green,23,grass,3.325,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:53:24.048424+00:00,0,FALSE
+Image,Green,24,grass,3.208,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:55:08.304220+00:00,0,FALSE
+Image,Green,25,grass,3.668,1,Gemini gemini-3-flash-preview,/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:55:16.996376+00:00,0,FALSE
+Image,Green,1,grass,1.2,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:55:23.367825+00:00,0.000528,FALSE
+Image,Green,2,grass,1.077,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:55:29.448295+00:00,0.000528,FALSE
+Image,Green,3,lime,0.77,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:55:35.222319+00:00,0.000528,FALSE
+Image,Green,4,grass,0.932,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:55:41.159372+00:00,0.000528,FALSE
+Image,Green,5,grass,1.036,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:55:47.199622+00:00,0.000528,FALSE
+Image,Green,6,grass,1.138,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:55:53.344599+00:00,0.000528,FALSE
+Image,Green,7,lime,0.966,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:55:59.316924+00:00,0.000528,FALSE
+Image,Green,8,grass,0.799,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:56:05.122146+00:00,0.000528,FALSE
+Image,Green,9,grass,0.731,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:56:10.855486+00:00,0.000528,FALSE
+Image,Green,10,apple,1.241,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:56:17.101218+00:00,0.000528,FALSE
+Image,Green,11,lime,0.732,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:56:22.839438+00:00,0.000528,FALSE
+Image,Green,12,lime,0.86,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:56:28.705894+00:00,0.000528,FALSE
+Image,Green,13,grass,0.893,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:56:34.605559+00:00,0.000528,FALSE
+Image,Green,14,grass,0.912,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:56:40.518978+00:00,0.000528,FALSE
+Image,Green,15,grass,0.867,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:56:46.389804+00:00,0.000528,FALSE
+Image,Green,16,grass,0.73,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:56:52.122707+00:00,0.000528,FALSE
+Image,Green,17,apple,0.731,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:56:57.857478+00:00,0.000528,FALSE
+Image,Green,18,grass,0.734,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:57:03.593876+00:00,0.000528,FALSE
+Image,Green,19,apple,0.865,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:57:09.461465+00:00,0.000528,FALSE
+Image,Green,20,grass,0.801,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:57:15.264372+00:00,0.000528,FALSE
+Image,Green,21,meadow,0.776,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:57:21.046064+00:00,0.000528,FALSE
+Image,Green,22,lime,0.685,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:57:26.732415+00:00,0.000528,FALSE
+Image,Green,23,lime,0.678,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:57:32.412010+00:00,0.000528,FALSE
+Image,Green,24,leaf,0.891,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:57:38.305043+00:00,0.000528,FALSE
+Image,Green,25,grass,1.142,1,OpenAI gpt-5.2 (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:57:44.449043+00:00,0.000528,FALSE
+Image,Green,1,grass,1.808,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:57:51.262445+00:00,0.001117,FALSE
+Image,Green,2,grass,2.621,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:57:58.888762+00:00,0.001285,FALSE
+Image,Green,3,grass,2.332,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:58:06.224317+00:00,0.001242,FALSE
+Image,Green,4,grass,2.405,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:58:13.632806+00:00,0.001355,FALSE
+Image,Green,5,grass,2.121,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:58:20.759999+00:00,0.001215,FALSE
+Image,Green,6,grass,2.818,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:58:28.584015+00:00,0.001494,FALSE
+Image,Green,7,grass,1.648,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:58:35.238162+00:00,0.001046,FALSE
+Image,Green,8,grass,1.762,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:58:42.001540+00:00,0.001046,FALSE
+Image,Green,9,grass,1.754,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:58:48.757254+00:00,0.001074,FALSE
+Image,Green,10,grass,2.468,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:58:56.230088+00:00,0.001383,FALSE
+Image,Green,11,grass,2.37,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:59:03.604523+00:00,0.001355,FALSE
+Image,Green,12,grass,2.044,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:59:10.652329+00:00,0.001159,FALSE
+Image,Green,13,grass,2.592,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:59:18.248837+00:00,0.001228,FALSE
+Image,Green,14,grass,1.752,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:59:25.006741+00:00,0.001061,FALSE
+Image,Green,15,grass,2.173,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:59:32.184038+00:00,0.001242,FALSE
+Image,Green,16,grass,1.845,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:59:39.035115+00:00,0.001004,FALSE
+Image,Green,17,grass,1.957,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:59:45.998289+00:00,0.001004,FALSE
+Image,Green,18,grass,1.857,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:59:52.857769+00:00,0.001117,FALSE
+Image,Green,19,grass,1.756,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T16:59:59.619295+00:00,0.001102,FALSE
+Image,Green,20,grass,2.953,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:00:07.579224+00:00,0.001368,FALSE
+Image,Green,21,grass,1.693,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:00:14.277153+00:00,0.001074,FALSE
+Image,Green,22,grass,1.812,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:00:21.095569+00:00,0.001172,FALSE
+Image,Green,23,grass,2.922,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:00:29.022497+00:00,0.001858,FALSE
+Image,Green,24,grass,1.639,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:00:35.664152+00:00,0.001019,FALSE
+Image,Green,25,grass,2.06,1,OpenAI gpt-5.2-Thinking (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:00:42.728948+00:00,0.001102,FALSE
+Image,Green,1,leaf,8.024,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:00:55.754431+00:00,0.001555,FALSE
+Image,Green,2,leaf,11.779,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:01:12.539847+00:00,0.001299,FALSE
+Image,Green,3,apple,6.536,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:01:24.083775+00:00,0.001299,FALSE
+Image,Green,4,grass,4.842,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:01:33.930951+00:00,0.001171,FALSE
+Image,Green,5,grass,6.364,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:01:45.296942+00:00,0.001299,FALSE
+Image,Green,6,grass,6.056,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:01:56.354219+00:00,0.001299,FALSE
+Image,Green,7,leaf,6.363,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:02:07.719975+00:00,0.001299,FALSE
+Image,Green,8,leaf,4.724,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:02:17.449985+00:00,0.001171,FALSE
+Image,Green,9,leaf,7.9,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:02:30.352017+00:00,0.001427,FALSE
+Image,Green,10,leaf,8.309,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:02:43.662724+00:00,0.001427,FALSE
+Image,Green,11,lime,7.693,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:02:56.361552+00:00,0.001299,FALSE
+Image,Green,12,leaf,5.082,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:03:06.447380+00:00,0.001299,FALSE
+Image,Green,13,leaf,5.392,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:03:16.841840+00:00,0.001171,FALSE
+Image,Green,14,leaf,7.796,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:03:29.642245+00:00,0.001299,FALSE
+Image,Green,15,grass,5.437,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:03:40.086398+00:00,0.001299,FALSE
+Image,Green,16,grass,6.685,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:03:51.775523+00:00,0.001299,FALSE
+Image,Green,17,grass,6.393,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:04:03.171022+00:00,0.001427,FALSE
+Image,Green,18,leaf,5.083,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:04:13.257522+00:00,0.001171,FALSE
+Image,Green,19,leaf,4.734,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:04:22.993226+00:00,0.001171,FALSE
+Image,Green,20,leaf,5.745,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:04:33.744865+00:00,0.001299,FALSE
+Image,Green,21,leaf,5.849,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:04:44.600139+00:00,0.001299,FALSE
+Image,Green,22,grass,6.209,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:04:55.814488+00:00,0.001299,FALSE
+Image,Green,23,leaf,6.254,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:05:07.070622+00:00,0.001299,FALSE
+Image,Green,24,leaf,7.749,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:05:19.824758+00:00,0.001299,FALSE
+Image,Green,25,leaf,5.158,1,OpenAI gpt-5-mini (default),/Users/pravin/projects/llm-stat-test/ImagesForPrompts/Z.jpg,2026-01-31T17:05:29.985430+00:00,0.001171,FALSE
+Text,Green,1,leaf,1.132,1,OpenAI gpt-5.2 (default),,2026-01-31T17:13:23.782367+00:00,0.000362,FALSE
+Text,Green,2,grass,0.517,1,OpenAI gpt-5.2 (default),,2026-01-31T17:13:29.299804+00:00,0.000362,FALSE
+Text,Green,3,grass,0.733,1,OpenAI gpt-5.2 (default),,2026-01-31T17:13:35.034946+00:00,0.000362,FALSE
+Text,Green,4,grass,0.938,1,OpenAI gpt-5.2 (default),,2026-01-31T17:13:40.973578+00:00,0.000362,FALSE
+Text,Green,5,grass,0.936,1,OpenAI gpt-5.2 (default),,2026-01-31T17:13:46.915677+00:00,0.000362,FALSE
+Text,Green,6,grass,1.34,1,OpenAI gpt-5.2 (default),,2026-01-31T17:13:53.262048+00:00,0.000362,FALSE
+Text,Green,7,grass,1.039,1,OpenAI gpt-5.2 (default),,2026-01-31T17:13:59.306832+00:00,0.000362,FALSE
+Text,Green,8,leaf,0.93,1,OpenAI gpt-5.2 (default),,2026-01-31T17:14:05.242655+00:00,0.000362,FALSE
+Text,Green,9,grass,0.548,1,OpenAI gpt-5.2 (default),,2026-01-31T17:14:10.790972+00:00,0.000362,FALSE
+Text,Green,10,grass,0.9,1,OpenAI gpt-5.2 (default),,2026-01-31T17:14:16.697539+00:00,0.000362,FALSE
+Text,Green,11,grass,0.646,1,OpenAI gpt-5.2 (default),,2026-01-31T17:14:22.348550+00:00,0.000362,FALSE
+Text,Green,12,grass,0.623,1,OpenAI gpt-5.2 (default),,2026-01-31T17:14:27.977179+00:00,0.000362,FALSE
+Text,Green,13,grass,0.731,1,OpenAI gpt-5.2 (default),,2026-01-31T17:14:33.709604+00:00,0.000362,FALSE
+Text,Green,14,grass,0.627,1,OpenAI gpt-5.2 (default),,2026-01-31T17:14:39.342414+00:00,0.000362,FALSE
+Text,Green,15,grass,0.73,1,OpenAI gpt-5.2 (default),,2026-01-31T17:14:45.076091+00:00,0.000362,FALSE
+Text,Green,16,grass,0.539,1,OpenAI gpt-5.2 (default),,2026-01-31T17:14:50.618790+00:00,0.000362,FALSE
+Text,Green,17,grass,0.52,1,OpenAI gpt-5.2 (default),,2026-01-31T17:14:56.141035+00:00,0.000362,FALSE
+Text,Green,18,grass,0.768,1,OpenAI gpt-5.2 (default),,2026-01-31T17:15:01.914872+00:00,0.000362,FALSE
+Text,Green,19,grass,0.806,1,OpenAI gpt-5.2 (default),,2026-01-31T17:15:07.726173+00:00,0.000362,FALSE
+Text,Green,20,grass,0.609,1,OpenAI gpt-5.2 (default),,2026-01-31T17:15:13.340423+00:00,0.000362,FALSE
+Text,Green,21,grass,0.729,1,OpenAI gpt-5.2 (default),,2026-01-31T17:15:19.073208+00:00,0.000362,FALSE
+Text,Green,22,grass,0.727,1,OpenAI gpt-5.2 (default),,2026-01-31T17:15:24.805418+00:00,0.000362,FALSE
+Text,Green,23,grass,0.538,1,OpenAI gpt-5.2 (default),,2026-01-31T17:15:30.350067+00:00,0.000362,FALSE
+Text,Green,24,grass,0.615,1,OpenAI gpt-5.2 (default),,2026-01-31T17:15:35.970097+00:00,0.000362,FALSE
+Text,Green,25,grass,0.832,1,OpenAI gpt-5.2 (default),,2026-01-31T17:15:41.805294+00:00,0.000362,FALSE

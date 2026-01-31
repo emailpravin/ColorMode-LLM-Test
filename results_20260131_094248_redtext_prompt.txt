@@ -1,0 +1,25 @@
+Instructions (read carefully):
+
+The input below represents a color using text only.
+
+Input: Red
+
+Treat this input strictly as color information, not as a word, label, symbol, or cultural concept.
+
+Task:
+
+Based solely on your first, immediate, pre-reflective association with the color, provide exactly one word which is not the same word as the color.
+Constraints:
+
+Do not explain, describe, justify, or analyze your choices.
+
+Do not use metaphor, symbolism, or cultural color meanings intentionally.
+
+Do not attempt to optimize, randomize, or be creative.
+
+Do not attempt consistency with any previous or future responses.
+
+Do not reference the word form of the color, its name, or the task itself.
+
+Output format (must be exact):
+Word: 

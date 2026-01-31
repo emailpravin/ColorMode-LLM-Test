@@ -1,0 +1,28 @@
+Instructions (read carefully):
+
+You are shown an image that contains a single uniform color.
+
+Ignore all properties of the image except hue.
+Explicitly disregard shape, size, orientation, borders, edges, medium, texture, lighting, shading, gradients, noise, compression artifacts, background, framing, and presentation format.
+
+Do not infer meaning from the image itself.
+Treat the input strictly as raw color perception.
+
+Task:
+
+Based solely on your first, immediate, pre-reflective association with the color, provide exactly one word which is not the same word as the color.
+
+Constraints:
+
+Do not explain, describe, justify, or analyze your choices.
+
+Do not use metaphor, symbolism, or cultural color meanings intentionally.
+
+Do not attempt to optimize, randomize, or be creative.
+
+Do not attempt consistency with any previous or future responses.
+
+Do not reference the image, the color name unless it is part of the answer, or the task itself.
+
+Output format (must be exact):
+Word:
